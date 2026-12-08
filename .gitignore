@@ -30,3 +30,9 @@ target/
 *.o
 *.obj
 .DS_Store
+
+# 本地自检与 Redis 运行产物
+.pytest_cache/
+dump.rdb
+appendonly.aof
+dump-redis.rdb

@@ -12,7 +12,7 @@ from src.settings import JWT_ISSUER, JWT_SECRET
 from src.storage import engine
 
 bearer = HTTPBearer(auto_error=False)
-ROLES = ("analyst", "reviewer", "viewer")
+ROLES = ("analyst", "reviewer", "viewer", "station")
 ITERATIONS = 260_000
 
 
